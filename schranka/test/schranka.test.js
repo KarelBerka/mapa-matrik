@@ -80,7 +80,8 @@ test("celý požadavek: dva PR", async () => {
   assert.equal(r.status, 200, JSON.stringify(data));
   assert.match(data.mapa, /mapa-matrik\/pull/);
   assert.match(data.index, /pe-pan\/matriky-index\/pull/);
-  assert.ok(volani.includes("POST /repos/ondrnovy/matriky-index/merge-upstream"));
+  assert.ok(volani.includes("GET /repos/pe-pan/matriky-index/git/ref/heads/main"));
+  assert.ok(!volani.some(v => v.includes("merge-upstream")), "main forku se nesynchronizuje");
   assert.ok(!volani.some(v => /merge$|\/merges/.test(v) && !v.includes("merge-upstream")), "schránka nic neslučuje");
 });
 

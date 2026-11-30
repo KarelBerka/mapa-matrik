@@ -334,10 +334,10 @@ export async function doMapy(gh, env, body, vetev, dnes, nastroj, kdo = null) {
 
 // Zápisy jednoho přispěvatele (pseudonym) za jeden den jdou do jednoho pull requestu indexu: větev
 // schranka-<pseudonym>-<den>, další odeslání téhož dne přidá commit do otevřeného PR. Bez pseudonymu PR na odeslání.
+// Větve ve forku vycházejí přímo z main indexu (fork sdílí objekty s upstreamem), main forku se nepoužívá ani nesynchronizuje.
 export async function doIndexu(gh, env, zapisy, vetev, nastroj, kdo = null, den = "") {
   const fork = env.FORK_INDEXU, upstream = env.REPO_INDEXU, owner = fork.split("/")[0];
-  await gh("POST", `/repos/${fork}/merge-upstream`, { branch: "main" });
-  const main = await gh("GET", `/repos/${fork}/git/ref/heads/main`);
+  const main = await gh("GET", `/repos/${upstream}/git/ref/heads/main`);
   let zaklad = main.object.sha, cil = vetev, otevreny = null;
   if (kdo) {
     const denni = `schranka-${kdo}-${den.replace(/-/g, "")}`;
