@@ -213,6 +213,6 @@ for v in V:
     v = {k: val for k, val in v.items() if val is not None}
     v["points"] = [{k: val for k, val in p.items() if val is not None} for p in v["points"]]
     d = os.path.join(OUT, v["archive"]); os.makedirs(d, exist_ok=True)
-    with open(os.path.join(d, v["portal_id"] + ".json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(d, v["portal_id"].replace(":", "_") + ".json"), "w", encoding="utf-8") as f:
         json.dump(v, f, ensure_ascii=False, indent=1); f.write("\n")
 print(len(V), "svazků")

@@ -11,7 +11,7 @@ import shutil
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from mapa import kind_of, load, mark_verified, place_info, place_names, slug
+from mapa import file_id, kind_of, load, mark_verified, place_info, place_names, slug
 
 PAGE = """<!doctype html>
 <html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -25,7 +25,7 @@ code{background:#f2f2f2;padding:0 .2em}@media (prefers-color-scheme: dark){body{
 <ul>
 <li><code>v1/index.json</code> – přehled a seznam obcí</li>
 <li><code>v1/obce/&lt;obec&gt;.json</code> – knihy pro obec (malá písmena bez diakritiky, mezery jako pomlčky, např. <code>v1/obce/krakov.json</code>)</li>
-<li><code>v1/svazky/&lt;archiv&gt;/&lt;id&gt;.json</code> – orientační body knihy</li>
+<li><code>v1/svazky/&lt;archiv&gt;/&lt;id&gt;.json</code> – orientační body knihy (dvojtečka v <code>id</code> je v názvu „_“)</li>
 </ul>
 <p>Svazků: VOLUMES, orientačních bodů: POINTS. Sestaveno BUILT. Licence dat CC0.</p>
 </body></html>
@@ -47,7 +47,7 @@ def main(argv):
     volumes = points = 0
     for path, vol in load():
         mark_verified(vol)
-        rel = f"svazky/{vol['archive']}/{vol['portal_id']}.json"
+        rel = f"svazky/{vol['archive']}/{file_id(vol['portal_id'])}.json"
         target = v1 / rel
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(json.dumps(vol, ensure_ascii=False, indent=1), encoding="utf-8")

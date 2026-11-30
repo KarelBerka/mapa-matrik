@@ -303,7 +303,7 @@ export async function doMapy(gh, env, body, vetev, dnes, nastroj, kdo = null) {
   const soubory = {};
   let pridano = 0, doplneno = 0;
   for (const [k, kn] of podleKnihy) {
-    const cesta = `data/${k}.json`;
+    const cesta = `data/${kn.archive}/${String(kn.portal_id).replace(/:/g, "_")}.json`;
     const stary = await soubor(gh, repo, cesta, main.object.sha);
     const vol = stary ? JSON.parse(stary) : novaKniha(kn.archive, kn.portal_id, kn.kniha, dnes);
     if (!stary && !vol.url) throw new Chyba(400, `nová kniha ${k} potřebuje url (stránku knihy na portálu archivu)`);

@@ -21,7 +21,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from kontrola import check
-from mapa import DATA
+from mapa import DATA, file_id
 
 ARCHIVE = "soa-plzen"
 BASE = "https://www.portafontium.eu/register/soap-pn/"
@@ -109,7 +109,7 @@ def main(argv):
         if wanted and not any(vol["portal_id"] == w or (w.endswith("-") and vol["portal_id"].startswith(w))
                               for w in wanted):
             continue
-        path = DATA / ARCHIVE / f"{vol['portal_id']}.json"
+        path = DATA / ARCHIVE / f"{file_id(vol['portal_id'])}.json"
         if path.exists():
             skipped += 1
             old = json.loads(path.read_text(encoding="utf-8"))

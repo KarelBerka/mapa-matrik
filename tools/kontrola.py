@@ -3,7 +3,7 @@ import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from mapa import KINDS, archive_key, POINT_KEYS, TYPES, VOLUME_KEYS, kind_of, load, norm, ruian, years
+from mapa import KINDS, archive_key, POINT_KEYS, TYPES, VOLUME_KEYS, file_id, kind_of, load, norm, ruian, years
 
 REQUIRED = ["schema", "archive", "portal", "portal_id", "url", "signature", "parish", "points", "sources"]
 ORDERS = {"chronological", "by_village", "by_village_bride", "mixed"}
@@ -18,8 +18,8 @@ def check(path, vol):
         errors.append(f"neznámé pole {key}")
     if vol.get("schema") != 1:
         errors.append("schema musí být 1")
-    if path.stem != str(vol.get("portal_id")):
-        errors.append(f"název souboru {path.stem} ≠ portal_id {vol.get('portal_id')}")
+    if path.stem != file_id(vol.get("portal_id")):
+        errors.append(f"název souboru {path.stem} ≠ {file_id(vol.get('portal_id'))} (portal_id {vol.get('portal_id')}, „:“ v názvu jako „_“)")
     if vol.get("archive") and archive_key(vol["archive"]) != vol["archive"]:
         errors.append(f"archive {vol['archive']} – v mapě se píše {archive_key(vol['archive'])} (složka data/{archive_key(vol['archive'])}/)")
     if path.parent.name != vol.get("archive"):

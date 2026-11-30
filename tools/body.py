@@ -16,7 +16,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import ruian
-from mapa import POINT_KEYS, TYPES, archive_key
+from mapa import POINT_KEYS, TYPES, archive_key, file_id
 
 STORE = pathlib.Path(os.environ.get("MAPA_MATRIK_BODY",
                                     pathlib.Path.home() / ".local" / "share" / "mapa-matrik" / "body.jsonl"))
@@ -87,7 +87,7 @@ def apply(repo, by):
     for e in entries:
         if "point" not in e:
             continue
-        path = pathlib.Path(repo) / "data" / e["archive"] / f"{e['portal_id']}.json"
+        path = pathlib.Path(repo) / "data" / e["archive"] / f"{file_id(e['portal_id'])}.json"
         if path not in touched:
             if path.exists():
                 touched[path] = json.loads(path.read_text(encoding="utf-8"))

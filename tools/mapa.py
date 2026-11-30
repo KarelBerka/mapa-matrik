@@ -23,6 +23,11 @@ RUIAN = pathlib.Path(__file__).resolve().parent.parent / "ciselniky" / "ruian_ca
 _ruian = None
 
 
+def file_id(portal_id):
+    """Název souboru svazku bez přípony: portal_id s „:“ → „_“ (Windows dvojtečku v názvu nedovolí, #262)."""
+    return str(portal_id).replace(":", "_")
+
+
 def load():
     for path in sorted(DATA.glob("*/*.json")):
         with open(path, encoding="utf-8") as f:

@@ -9,7 +9,7 @@ import time
 import urllib.error
 import urllib.request
 
-from mapa import in_district, load, mark_verified, norm, place_names, slug, WEB
+from mapa import file_id, in_district, load, mark_verified, norm, place_names, slug, WEB
 
 CACHE = pathlib.Path(os.environ.get("MAPA_MATRIK_CACHE", pathlib.Path.home() / ".cache" / "mapa-matrik" / "web"))
 TTL = 24 * 3600
@@ -29,7 +29,7 @@ class Local:
 
     def volume(self, archive, portal_id):
         for path, vol in load():
-            if path.parent.name == archive and path.stem == portal_id:
+            if path.parent.name == archive and path.stem == file_id(portal_id):
                 return mark_verified(vol)
         return None
 
@@ -67,7 +67,7 @@ class Web:
         return [v for v in (self.get(r["path"]) for r in refs) if v]
 
     def volume(self, archive, portal_id):
-        return self.get(f"svazky/{archive}/{portal_id}.json")
+        return self.get(f"svazky/{archive}/{file_id(portal_id)}.json")
 
 
 def source(mode):

@@ -1,6 +1,6 @@
 # Formát mapy svazku
 
-Jeden svazek (matriční kniha) = jeden soubor `data/<archiv>/<portal_id>.json`, kódování UTF-8.
+Jeden svazek (matriční kniha) = jeden soubor `data/<archiv>/<portal_id>.json`, kódování UTF-8. Dvojtečku z `portal_id` (ZA Opava, `xid` typu `29e3f91ac933f2f4:2c7af293:…`) píše název souboru jako `_`, protože ji Windows v názvu nedovolí; v souboru zůstává `portal_id` beze změny. Stejně se jmenuje i veřejný soubor `v1/svazky/<archiv>/<název>.json`.
 Klíče jsou anglicky (aby je snadno četly nástroje odkudkoli), hodnoty česky tak, jak je píše archiv.
 
 ```json
