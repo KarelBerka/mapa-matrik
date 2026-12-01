@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b3a7f50f-fe12-4d6a-b0e5-f39266eb6238",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b3a7f50f-fe12-4d6a-b0e5-f39266eb6238",
+ "signature": "145-4018",
+ "parish": "Skuhrov nad Bělou",
+ "records": {
+  "O": "1854–1895"
+ },
+ "points": [
+  {
+   "scan": 151,
+   "type": "O",
+   "year": 1886,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ],
+ "scans": 191
+}

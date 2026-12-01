@@ -42,6 +42,13 @@
  "district": "Rychnov nad Kněžnou",
  "points": [
   {
+   "scan": 54,
+   "type": "O",
+   "year": 1848,
+   "place": "Hamernice",
+   "by": "schranka"
+  },
+  {
    "scan": 80,
    "type": "O",
    "place": "Pičberk",
@@ -84,6 +91,13 @@
    "year_to": 1832,
    "page": "228–229",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 93,
+   "type": "O",
+   "year": 1821,
+   "place": "Kvasiny",
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -94,6 +108,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-30"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
   }
  ]
 }

@@ -41,6 +41,13 @@
  "district": "Rychnov nad Kněžnou",
  "points": [
   {
+   "scan": 69,
+   "type": "N",
+   "year": 1804,
+   "place": "Solnice",
+   "by": "schranka"
+  },
+  {
    "scan": 88,
    "type": "N",
    "place": "Solnice",
@@ -72,6 +79,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
   }
  ]
 }

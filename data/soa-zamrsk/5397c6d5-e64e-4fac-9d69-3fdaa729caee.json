@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "5397c6d5-e64e-4fac-9d69-3fdaa729caee",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/5397c6d5-e64e-4fac-9d69-3fdaa729caee",
+ "signature": "17-1",
+ "parish": "Černíkovice",
+ "records": {
+  "N": "1784–1798"
+ },
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1789,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ],
+ "scans": 78
+}

@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "10857589-7423-4461-9a32-9f1c7933683c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/10857589-7423-4461-9a32-9f1c7933683c",
+ "signature": "150-11",
+ "parish": "Solnice",
+ "records": {
+  "Z": "1816–1854"
+ },
+ "points": [
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1827,
+   "by": "schranka"
+  },
+  {
+   "scan": 74,
+   "type": "Z",
+   "year": 1853,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ],
+ "scans": 120
+}

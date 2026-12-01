@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "9ec9669d-6a1f-48be-8f0d-0da5747134b2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/9ec9669d-6a1f-48be-8f0d-0da5747134b2",
+ "signature": "145-7713",
+ "parish": "Skuhrov nad Bělou",
+ "records": {
+  "Z": "1854–1921"
+ },
+ "points": [
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1856,
+   "place": "Hamernice",
+   "by": "schranka"
+  },
+  {
+   "scan": 198,
+   "type": "Z",
+   "year": 1864,
+   "place": "Nová Ves",
+   "by": "schranka"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1894,
+   "place": "Pičberk",
+   "by": "schranka"
+  },
+  {
+   "scan": 218,
+   "type": "Z",
+   "year": 1855,
+   "place": "Proloh",
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ],
+ "scans": 266
+}
