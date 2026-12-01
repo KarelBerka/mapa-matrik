@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "ff78ed0f-f3eb-4f67-a60f-9bf87e01201f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/ff78ed0f-f3eb-4f67-a60f-9bf87e01201f",
+ "signature": "77-6162",
+ "parish": "Kostelec nad Orlicí",
+ "records": {
+  "N": "1901–1919"
+ },
+ "points": [
+  {
+   "scan": 298,
+   "type": "N",
+   "year": 1909,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ],
+ "scans": 385
+}

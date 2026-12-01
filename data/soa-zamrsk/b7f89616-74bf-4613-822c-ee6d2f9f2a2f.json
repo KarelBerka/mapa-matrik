@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b7f89616-74bf-4613-822c-ee6d2f9f2a2f",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b7f89616-74bf-4613-822c-ee6d2f9f2a2f",
+ "signature": "9351",
+ "parish": "Rychnov nad Kněžnou",
+ "records": {
+  "O": "1926–1943"
+ },
+ "points": [
+  {
+   "scan": 253,
+   "type": "O",
+   "year": 1932,
+   "by": "schranka"
+  },
+  {
+   "scan": 565,
+   "type": "O",
+   "year": 1942,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ],
+ "scans": 638
+}

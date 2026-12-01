@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "35ab0118-458b-40bf-a040-75312000792c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/35ab0118-458b-40bf-a040-75312000792c",
+ "signature": "9101",
+ "parish": "Pardubice",
+ "records": {
+  "O": "1942–1945"
+ },
+ "points": [
+  {
+   "scan": 124,
+   "type": "O",
+   "year": 1943,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ],
+ "scans": 256
+}
