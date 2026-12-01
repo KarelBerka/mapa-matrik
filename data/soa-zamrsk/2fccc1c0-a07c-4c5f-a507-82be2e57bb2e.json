@@ -96,6 +96,12 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 137,
+   "type": "N",
+   "year": 1784,
+   "by": "schranka"
+  },
+  {
    "scan": 140,
    "type": "N",
    "note": "konec oddílu N",
@@ -361,6 +367,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
   }
  ]
 }

@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "af9c6d51-55c3-4eb2-97be-a96bfb9e0fb4",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/af9c6d51-55c3-4eb2-97be-a96bfb9e0fb4",
+ "signature": "591",
+ "parish": "Havlíčkova Borová",
+ "records": {
+  "N": "1752–1784"
+ },
+ "points": [
+  {
+   "scan": 179,
+   "type": "N",
+   "year": 1783,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ],
+ "scans": 186
+}

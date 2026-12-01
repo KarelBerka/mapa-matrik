@@ -1,0 +1,293 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "1f20d56e-892f-4efb-81f6-fd49b33fc0c2",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/1f20d56e-892f-4efb-81f6-fd49b33fc0c2",
+ "signature": "6029",
+ "parish": "Krucemburk",
+ "records": {
+  "N": "1784–1921",
+  "O": "1784–1921",
+  "Z": "1784–1921"
+ },
+ "points": [
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1786,
+   "by": "schranka"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1789,
+   "by": "schranka"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1788,
+   "by": "schranka"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1794,
+   "by": "schranka"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1795,
+   "by": "schranka"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1797,
+   "by": "schranka"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1799,
+   "by": "schranka"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1802,
+   "by": "schranka"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1814,
+   "by": "schranka"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1820,
+   "by": "schranka"
+  },
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1822,
+   "by": "schranka"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1824,
+   "by": "schranka"
+  },
+  {
+   "scan": 39,
+   "type": "N",
+   "year": 1826,
+   "by": "schranka"
+  },
+  {
+   "scan": 40,
+   "type": "N",
+   "year": 1827,
+   "by": "schranka"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1830,
+   "by": "schranka"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1833,
+   "by": "schranka"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1836,
+   "by": "schranka"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1809,
+   "by": "schranka"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1835,
+   "by": "schranka"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1842,
+   "by": "schranka"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1844,
+   "by": "schranka"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1846,
+   "by": "schranka"
+  },
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1856,
+   "by": "schranka"
+  },
+  {
+   "scan": 102,
+   "type": "Z",
+   "year": 1800,
+   "by": "schranka"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1813,
+   "by": "schranka"
+  },
+  {
+   "scan": 110,
+   "type": "Z",
+   "year": 1822,
+   "by": "schranka"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1827,
+   "by": "schranka"
+  },
+  {
+   "scan": 111,
+   "type": "Z",
+   "year": 1826,
+   "by": "schranka"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1835,
+   "by": "schranka"
+  },
+  {
+   "scan": 115,
+   "type": "Z",
+   "year": 1837,
+   "by": "schranka"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1841,
+   "by": "schranka"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1843,
+   "by": "schranka"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1844,
+   "by": "schranka"
+  },
+  {
+   "scan": 135,
+   "type": "Z",
+   "year": 1866,
+   "by": "schranka"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1869,
+   "by": "schranka"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1868,
+   "by": "schranka"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1869,
+   "by": "schranka"
+  },
+  {
+   "scan": 137,
+   "type": "Z",
+   "year": 1870,
+   "by": "schranka"
+  },
+  {
+   "scan": 139,
+   "type": "Z",
+   "year": 1874,
+   "by": "schranka"
+  },
+  {
+   "scan": 140,
+   "type": "Z",
+   "year": 1880,
+   "by": "schranka"
+  },
+  {
+   "scan": 142,
+   "type": "Z",
+   "year": 1887,
+   "by": "schranka"
+  },
+  {
+   "scan": 144,
+   "type": "Z",
+   "year": 1893,
+   "by": "schranka"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1902,
+   "by": "schranka"
+  },
+  {
+   "scan": 147,
+   "type": "Z",
+   "year": 1905,
+   "by": "schranka"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1913,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ],
+ "scans": 150
+}

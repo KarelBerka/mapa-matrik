@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "fcaa8ef7-35fd-4ac1-a792-e9c1d14120fa",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/fcaa8ef7-35fd-4ac1-a792-e9c1d14120fa",
+ "signature": "6-8",
+ "parish": "Bílý Újezd",
+ "records": {
+  "N": "1845–1857"
+ },
+ "points": [
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1854,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ],
+ "scans": 297
+}

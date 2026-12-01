@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "27be61dc-5f3f-457d-a727-4fb2a111b365",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/27be61dc-5f3f-457d-a727-4fb2a111b365",
+ "signature": "6044",
+ "parish": "Přibyslav",
+ "records": {
+  "Z": "1768–1902"
+ },
+ "points": [
+  {
+   "scan": 104,
+   "type": "Z",
+   "year": 1828,
+   "by": "schranka"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1832,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ],
+ "scans": 198
+}
