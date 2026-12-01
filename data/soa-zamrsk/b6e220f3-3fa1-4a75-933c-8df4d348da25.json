@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "b6e220f3-3fa1-4a75-933c-8df4d348da25",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/b6e220f3-3fa1-4a75-933c-8df4d348da25",
+ "signature": "R 17-1",
+ "parish": "Svratouch",
+ "records": {
+  "N": "1782–1817",
+  "Z": "1784–1849"
+ },
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1793,
+   "by": "schranka"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1844,
+   "by": "schranka"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1845,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ],
+ "scans": 114
+}

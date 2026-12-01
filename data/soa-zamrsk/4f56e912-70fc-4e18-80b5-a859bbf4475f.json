@@ -11,6 +11,30 @@
  },
  "points": [
   {
+   "scan": 15,
+   "type": "N",
+   "year": 1859,
+   "by": "schranka"
+  },
+  {
+   "scan": 70,
+   "type": "N",
+   "year": 1864,
+   "by": "schranka"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1865,
+   "by": "schranka"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1872,
+   "by": "schranka"
+  },
+  {
    "scan": 140,
    "type": "N",
    "year": 1872,
@@ -36,12 +60,22 @@
    "year": 1876,
    "months": "V",
    "by": "vmachek"
+  },
+  {
+   "scan": 248,
+   "type": "N",
+   "year": 1887,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "vmachek",
    "date": "2026-11-13"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
   }
  ]
 }

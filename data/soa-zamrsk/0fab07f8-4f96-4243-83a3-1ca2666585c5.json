@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "0fab07f8-4f96-4243-83a3-1ca2666585c5",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/0fab07f8-4f96-4243-83a3-1ca2666585c5",
+ "signature": "L 3-6",
+ "parish": "Krucemburk",
+ "records": {
+  "O": "1797–1846"
+ },
+ "points": [
+  {
+   "scan": 3,
+   "type": "O",
+   "year": 1797,
+   "by": "schranka"
+  },
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1798,
+   "by": "schranka"
+  },
+  {
+   "scan": 5,
+   "type": "O",
+   "year": 1800,
+   "by": "schranka"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1831,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ],
+ "scans": 44
+}
