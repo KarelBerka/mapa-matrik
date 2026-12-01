@@ -11,6 +11,13 @@
  },
  "points": [
   {
+   "scan": 8,
+   "type": "N",
+   "year": 1800,
+   "place": "Bystré",
+   "by": "schranka"
+  },
+  {
    "scan": 165,
    "type": "N",
    "year": 1814,
@@ -92,6 +99,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
   }
  ]
 }

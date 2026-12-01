@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7200",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7200",
+ "signature": "Velká Losenice, římskokatolická matrika narozených 1754–1784 (kniha č. 16390)",
+ "parish": "Velká Losenice",
+ "records": {
+  "N": "1754–1784"
+ },
+ "points": [
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1780,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ]
+}

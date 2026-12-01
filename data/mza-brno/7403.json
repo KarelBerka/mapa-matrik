@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7403",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7403",
+ "signature": "Sázava (okres Žďár nad Sázavou), evangelická helvetská matrika oddaných 1830–1882 (kniha č. 16760)",
+ "parish": "Sázava",
+ "records": {
+  "O": "1830–1882"
+ },
+ "points": [
+  {
+   "scan": 4,
+   "type": "O",
+   "year": 1831,
+   "by": "schranka"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1843,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ],
+ "scans": 112
+}

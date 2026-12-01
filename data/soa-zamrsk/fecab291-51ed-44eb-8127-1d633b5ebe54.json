@@ -35,12 +35,40 @@
    "months": "VI–VII",
    "page": "30–31",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1788,
+   "by": "schranka"
+  },
+  {
+   "scan": 185,
+   "type": "N",
+   "year": 1819,
+   "by": "schranka"
+  },
+  {
+   "scan": 186,
+   "type": "N",
+   "year": 1820,
+   "by": "schranka"
+  },
+  {
+   "scan": 191,
+   "type": "N",
+   "year": 1824,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
   }
  ]
 }

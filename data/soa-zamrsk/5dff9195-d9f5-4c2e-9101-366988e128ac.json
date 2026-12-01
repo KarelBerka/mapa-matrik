@@ -27,12 +27,34 @@
    "months": "III–V",
    "page": "40–41",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1808,
+   "by": "schranka"
+  },
+  {
+   "scan": 103,
+   "type": "Z",
+   "year": 1829,
+   "by": "schranka"
+  },
+  {
+   "scan": 132,
+   "type": "Z",
+   "year": 1853,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
   }
  ]
 }

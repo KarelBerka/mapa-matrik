@@ -43,6 +43,13 @@
  "district": "Rychnov nad Kněžnou",
  "points": [
   {
+   "scan": 74,
+   "type": "N",
+   "year": 1824,
+   "place": "Hamernice",
+   "by": "schranka"
+  },
+  {
    "scan": 125,
    "type": "N",
    "place": "Debřece",
@@ -70,6 +77,13 @@
    "months": "V–VII",
    "page": "243–244",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1797,
+   "place": "Kvasiny",
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -80,6 +94,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-30"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
   }
  ]
 }

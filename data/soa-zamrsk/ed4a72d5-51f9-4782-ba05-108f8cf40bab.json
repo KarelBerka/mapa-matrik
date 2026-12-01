@@ -89,6 +89,18 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 38,
+   "type": "N",
+   "year": 1780,
+   "by": "schranka"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1781,
+   "by": "schranka"
+  },
+  {
    "scan": 52,
    "type": "N",
    "year": 1782,
@@ -134,6 +146,12 @@
    "year": 1777,
    "page": "8–9",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 81,
+   "type": "O",
+   "year": 1780,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -144,6 +162,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
   }
  ]
 }

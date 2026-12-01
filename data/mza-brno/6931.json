@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6931",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6931",
+ "signature": "Řečice, římskokatolické, oddaní (kniha 16109)",
+ "parish": "Řečice",
+ "records": {
+  "O": "1807"
+ },
+ "points": [
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1807,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ]
+}

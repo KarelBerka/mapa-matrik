@@ -76,6 +76,12 @@
    "months": "XI",
    "page": "114",
    "by": "kosarlukascz"
+  },
+  {
+   "scan": 213,
+   "type": "O",
+   "year": 1773,
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -86,6 +92,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-29"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
   }
  ]
 }

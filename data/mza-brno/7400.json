@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "7400",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/7400",
+ "signature": "Sázava, evangelická helvetská matrika narozených 1786–1830, oddaných 1791–1829, zemřelých 1787–1830 (kniha č. 16754)",
+ "parish": "Sázava",
+ "records": {
+  "N": "1786–1830",
+  "O": "1786–1830",
+  "Z": "1786–1830"
+ },
+ "points": [
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1812,
+   "by": "schranka"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1805,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ],
+ "scans": 88
+}

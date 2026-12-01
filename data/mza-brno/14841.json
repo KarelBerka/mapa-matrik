@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "14841",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14841",
+ "signature": "Radešínská Svratka – Řečice, matrika zemřelých 1879–1949 (kniha č. 16115)",
+ "parish": "Radešínská Svratka",
+ "records": {
+  "Z": "1879–1949"
+ },
+ "points": [
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1891,
+   "by": "schranka"
+  },
+  {
+   "scan": 97,
+   "type": "Z",
+   "year": 1906,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ]
+}
