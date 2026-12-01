@@ -65,12 +65,22 @@
    "year": 1785,
    "year_to": 1786,
    "by": "pe-pan"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1805,
+   "by": "schranka"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
   }
  ]
 }

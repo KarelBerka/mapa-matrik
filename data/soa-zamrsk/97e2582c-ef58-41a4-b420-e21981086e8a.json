@@ -121,6 +121,13 @@
    "year": 1831,
    "months": "III",
    "by": "pe-pan"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1836,
+   "place": "Osečnice",
+   "by": "schranka"
   }
  ],
  "sources": [
@@ -131,6 +138,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
   }
  ]
 }

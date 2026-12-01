@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "02c06ef8-65a9-42b4-b471-ff830b900e7c",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/02c06ef8-65a9-42b4-b471-ff830b900e7c",
+ "signature": "171-2799",
+ "parish": "Velký Uhřínov",
+ "records": {
+  "Z": "1784–1837",
+  "N": "1784–1837",
+  "O": "1784–1837"
+ },
+ "points": [
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1824,
+   "by": "schranka"
+  },
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1837,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ],
+ "scans": 65
+}

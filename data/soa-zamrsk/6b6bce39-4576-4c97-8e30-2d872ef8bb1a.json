@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "archive": "soa-zamrsk",
+ "portal": "aron",
+ "portal_id": "6b6bce39-4576-4c97-8e30-2d872ef8bb1a",
+ "url": "https://aron.vychodoceskearchivy.cz/apu/6b6bce39-4576-4c97-8e30-2d872ef8bb1a",
+ "signature": "25-3958",
+ "parish": "Dobré",
+ "records": {
+  "N": "1839–1892"
+ },
+ "points": [
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1886,
+   "by": "schranka"
+  }
+ ],
+ "sources": [
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
+  }
+ ],
+ "scans": 151
+}

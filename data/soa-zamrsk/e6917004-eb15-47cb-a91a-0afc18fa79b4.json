@@ -119,6 +119,13 @@
    "by": "kosarlukascz"
   },
   {
+   "scan": 61,
+   "type": "Z",
+   "year": 1803,
+   "place": "Osečnice",
+   "by": "schranka"
+  },
+  {
    "scan": 62,
    "type": "Z",
    "place": "Osečnice",
@@ -145,6 +152,10 @@
   {
    "by": "kosarlukascz",
    "date": "2026-11-28"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
   }
  ]
 }

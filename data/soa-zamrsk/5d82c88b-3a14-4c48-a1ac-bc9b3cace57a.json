@@ -67,6 +67,13 @@
    "by": "pe-pan"
   },
   {
+   "scan": 41,
+   "type": "N",
+   "year": 1828,
+   "place": "Velký Uhřínov",
+   "by": "schranka"
+  },
+  {
    "scan": 102,
    "type": "N",
    "year": 1785,
@@ -106,6 +113,10 @@
   {
    "by": "matriky-index",
    "date": "2026-11-13"
+  },
+  {
+   "by": "schranka",
+   "date": "2026-12-01"
   }
  ]
 }
