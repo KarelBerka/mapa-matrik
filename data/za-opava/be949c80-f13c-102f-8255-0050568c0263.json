@@ -2,10 +2,10 @@
  "schema": 1,
  "archive": "za-opava",
  "portal": "digi-archives",
- "portal_id": "be949974-f13c-102f-8255-0050568c0263",
- "url": "https://digi.archives.cz/da/permalink/be949974-f13c-102f-8255-0050568c0263",
+ "portal_id": "be949c80-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink/be949c80-f13c-102f-8255-0050568c0263",
  "signature": "N Spálov 1851–1883, Sv. IV",
- "parish": "N Spálov",
+ "parish": "Spálov",
  "places": [
   "Spálov"
  ],
@@ -59,7 +59,7 @@
  "sources": [
   {
    "by": "KarelBerka",
-   "date": "2026-12-08"
+   "date": "2026-12-09"
   }
  ]
 }
